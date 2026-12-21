@@ -1,0 +1,103 @@
+/* Custom styles complementing Tailwind CSS */
+:root {
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-serif: 'Source Serif 4', Georgia, Cambria, 'Times New Roman', serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: var(--font-sans);
+}
+
+.font-serif-display {
+  font-family: var(--font-serif);
+}
+
+/* Subtle active nav underline */
+.nav-link {
+  position: relative;
+}
+
+.nav-link::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0;
+  height: 2px;
+  background-color: #2563eb;
+  transition: width 0.2s ease;
+}
+
+.dark .nav-link::after {
+  background-color: #60a5fa;
+}
+
+.nav-link:hover::after,
+.nav-link[aria-current="page"]::after {
+  width: 100%;
+}
+
+/* Card hover elevation */
+.elevate-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.elevate-card:hover {
+  transform: translateY(-2px);
+}
+
+/* Accordion smooth reveal for publication summaries */
+.pub-details {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.35s ease, opacity 0.25s ease;
+  opacity: 0;
+}
+
+.pub-details.open {
+  max-height: 500px;
+  opacity: 1;
+}
+
+/* Lightbox animations */
+#lightbox {
+  transition: opacity 0.2s ease;
+}
+
+#lightbox.hidden {
+  opacity: 0;
+  pointer-events: none;
+}
+
+#lightbox-img {
+  transition: transform 0.2s ease;
+}
+
+/* Mobile drawer transition */
+#mobile-drawer-panel {
+  transition: transform 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Custom toast notification */
+#toast {
+  transition: opacity 0.25s ease, transform 0.25s ease;
+}
+
+/* Clean print styles for Resume page */
+@media print {
+  header, footer, #scroll-top-btn, .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #0f172a !important;
+  }
+  .print-reset {
+    box-shadow: none !important;
+    border: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    max-width: 100% !important;
+  }
+}

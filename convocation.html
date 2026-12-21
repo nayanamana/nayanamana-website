@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ph.D. Convocation — Nayanamana Samarasinghe, Ph.D.</title>
+  <meta name="description" content="Concordia University Spring 2023 Ph.D. Convocation videos, portrait gallery, and graduating cohort mosaic." />
+  <link rel="icon" href="assets/images/logo-naya.jpg" sizes="32x32" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:wght@600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config = { darkMode: 'class' };</script>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/gallery.js" defer></script>
+</head>
+<body class="bg-slate-50 text-slate-800 dark:bg-slate-950 dark:text-slate-100 antialiased min-h-screen flex flex-col">
+  <a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[150] focus:px-4 focus:py-2 focus:bg-blue-700 focus:text-white focus:rounded-md">
+    Skip to content
+  </a>
+
+  <!-- Header -->
+  <header class="sticky top-0 z-40 bg-white/90 dark:bg-slate-900/90 backdrop-blur-md border-b border-slate-200 dark:border-slate-800">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-3 group">
+        <img src="assets/images/logo-naya.jpg" alt="Naya logo" class="w-9 h-9 rounded-lg object-cover ring-1 ring-slate-200 dark:ring-slate-700" />
+        <div class="leading-tight">
+          <span class="block font-semibold text-slate-900 dark:text-white group-hover:text-blue-700 dark:group-hover:text-blue-400 transition">
+            Nayanamana Samarasinghe
+          </span>
+          <span class="block text-xs text-slate-500 dark:text-slate-400">Ph.D. · Security &amp; Privacy</span>
+        </div>
+      </a>
+
+      <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-7 text-sm font-medium">
+        <a href="index.html" class="nav-link text-slate-600 dark:text-slate-300 hover:text-blue-700 dark:hover:text-blue-400 transition">Home</a>
+        <a href="academics.html" class="nav-link text-slate-600 dark:text-slate-300 hover:text-blue-700 dark:hover:text-blue-400 transition">Academics</a>
+        <a href="publications.html" class="nav-link text-slate-600 dark:text-slate-300 hover:text-blue-700 dark:hover:text-blue-400 transition">Publications</a>
+<!--
+        <a href="resume.html" class="nav-link text-slate-600 dark:text-slate-300 hover:text-blue-700 dark:hover:text-blue-400 transition">Resume</a>
+-->
+        <a href="convocation.html" aria-current="page" class="nav-link text-blue-700 dark:text-blue-400">Convocation</a>
+        <button type="button" data-theme-toggle class="p-2 rounded-lg text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition" aria-label="Toggle dark mode">
+          <svg data-icon-moon class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z" /></svg>
+          <svg data-icon-sun class="w-5 h-5 hidden" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m8.66-9H21M3 12H2m15.07-6.07l-.7.7M7.63 16.37l-.7.7m10.14 0l-.7-.7M7.63 7.63l-.7-.7M12 7a5 5 0 100 10 5 5 0 000-10z" /></svg>
+        </button>
+      </nav>
+
+      <div class="flex md:hidden items-center gap-1">
+        <button type="button" data-theme-toggle class="p-2 rounded-lg text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition" aria-label="Toggle dark mode">
+          <svg data-icon-moon class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z" /></svg>
+          <svg data-icon-sun class="w-5 h-5 hidden" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m8.66-9H21M3 12H2m15.07-6.07l-.7.7M7.63 16.37l-.7.7m10.14 0l-.7-.7M7.63 7.63l-.7-.7M12 7a5 5 0 100 10 5 5 0 000-10z" /></svg>
+        </button>
+        <button id="mobile-menu-open" type="button" class="p-2 rounded-lg text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 transition" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" /></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div id="mobile-drawer" class="fixed inset-0 z-50 hidden md:hidden" role="dialog" aria-modal="true" aria-label="Mobile Navigation">
+    <div id="mobile-drawer-overlay" class="fixed inset-0 bg-slate-950/50 backdrop-blur-sm"></div>
+    <div id="mobile-drawer-panel" class="fixed top-0 right-0 bottom-0 w-72 max-w-[85vw] bg-white dark:bg-slate-900 shadow-2xl transform translate-x-full flex flex-col">
+      <div class="h-16 px-5 flex items-center justify-between border-b border-slate-200 dark:border-slate-800">
+        <span class="font-semibold text-slate-900 dark:text-white">Menu</span>
+        <button id="mobile-menu-close" type="button" class="p-2 rounded-lg text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800" aria-label="Close menu">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" /></svg>
+        </button>
+      </div>
+      <nav class="p-4 flex flex-col gap-1 text-base font-medium">
+        <a href="index.html" class="px-4 py-3 rounded-lg text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">Home</a>
+        <a href="academics.html" class="px-4 py-3 rounded-lg text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">Academic Achievements</a>
+        <a href="publications.html" class="px-4 py-3 rounded-lg text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">Publications</a>
+<!--
+        <a href="resume.html" class="px-4 py-3 rounded-lg text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">Resume</a>
+-->
+        <a href="convocation.html" aria-current="page" class="px-4 py-3 rounded-lg bg-blue-50 dark:bg-blue-950/60 text-blue-700 dark:text-blue-300">Ph.D. Convocation</a>
+      </nav>
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  <main id="main-content" class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14">
+    <header class="mb-10">
+      <p class="text-xs font-semibold uppercase tracking-wider text-blue-700 dark:text-blue-400">Concordia University · June 21, 2023</p>
+      <h1 class="mt-2 font-serif-display text-3xl sm:text-4xl font-bold text-slate-900 dark:text-white">
+        Ph.D. Convocation
+      </h1>
+      <p class="mt-3 text-slate-600 dark:text-slate-400 max-w-2xl">
+        Gina Cody School of Engineering and Computer Science — Spring 2023 Convocation Ceremony (3:00 p.m.).
+      </p>
+    </header>
+
+    <!-- Videos Section -->
+    <section class="space-y-8 mb-14">
+      <h2 class="font-serif-display text-2xl font-bold text-slate-900 dark:text-white">Videos</h2>
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <!-- Short Clip -->
+        <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200/80 dark:border-slate-800 p-4 sm:p-5 shadow-sm">
+          <h3 class="font-semibold text-slate-900 dark:text-white mb-3">Short Clip</h3>
+          <div class="aspect-video rounded-xl overflow-hidden bg-slate-950">
+            <video controls class="w-full h-full object-contain" preload="metadata">
+              <source src="assets/videos/phd_spring_convocation_2023.mp4" type="video/mp4" />
+              Your browser does not support HTML5 video.
+            </video>
+          </div>
+        </div>
+
+        <!-- Full Ceremony Video -->
+        <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200/80 dark:border-slate-800 p-4 sm:p-5 shadow-sm">
+          <h3 class="font-semibold text-slate-900 dark:text-white mb-3">Full Ceremony Video</h3>
+          <div class="aspect-video rounded-xl overflow-hidden bg-slate-950">
+            <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/-hM3D1kgs9c?si=6QUyaVXMYmL5K2ZF" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Photographs Section -->
+    <section class="mb-14">
+      <div class="flex items-end justify-between gap-4 mb-6">
+        <div>
+          <h2 class="font-serif-display text-2xl font-bold text-slate-900 dark:text-white">Photographs</h2>
+          <p class="mt-1 text-sm text-slate-500 dark:text-slate-400">Click any photograph to view full size (use arrow keys to navigate).</p>
+        </div>
+      </div>
+
+      <!-- Studio Portraits -->
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-5 mb-5">
+        <figure
+          role="button"
+          tabindex="0"
+          data-gallery-item
+          data-src="assets/images/convocation-portrait.jpg"
+          data-caption="Ph.D. Graduation Portrait — Concordia University Regalia (Spring 2023)"
+          class="elevate-card group cursor-pointer bg-white dark:bg-slate-900 rounded-2xl border border-slate-200/80 dark:border-slate-800 overflow-hidden shadow-sm focus:outline-none focus:ring-2 focus:ring-blue-500"
+        >
+          <div class="aspect-[2/3] overflow-hidden bg-slate-100 dark:bg-slate-800">
+            <img src="assets/images/convocation-portrait.jpg" alt="Ph.D. Graduation Portrait in Concordia regalia" class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-300" loading="lazy" />
+          </div>
+          <figcaption class="px-4 py-3 text-xs font-medium text-slate-600 dark:text-slate-300">Doctoral Regalia Portrait</figcaption>
+        </figure>
+
+        <figure
+          role="button"
+          tabindex="0"
+          data-gallery-item
+          data-src="assets/images/convocation-regalia.jpg"
+          data-caption="Holding the diploma scroll and red rose in full doctoral tam and gown"
+          class="elevate-card group cursor-pointer bg-white dark:bg-slate-900 rounded-2xl border border-slate-200/80 dark:border-slate-800 overflow-hidden shadow-sm focus:outline-none focus:ring-2 focus:ring-blue-500"
+        >
+          <div class="aspect-[2/3] overflow-hidden bg-slate-100 dark:bg-slate-800">
+            <img src="assets/images/convocation-regalia.jpg" alt="Holding diploma scroll and red rose in doctoral tam" class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-300" loading="lazy" />
+          </div>
+          <figcaption class="px-4 py-3 text-xs font-medium text-slate-600 dark:text-slate-300">Doctoral Tam &amp; Diploma Scroll</figcaption>
+        </figure>
+
+        <figure
+          role="button"
+          tabindex="0"
+          data-gallery-item
+          data-src="assets/images/convocation-thumbs.jpg"
+          data-caption="Celebrating completion of the Ph.D. in Information &amp; Systems Engineering"
+          class="elevate-card group cursor-pointer bg-white dark:bg-slate-900 rounded-2xl border border-slate-200/80 dark:border-slate-800 overflow-hidden shadow-sm focus:outline-none focus:ring-2 focus:ring-blue-500"
+        >
+          <div class="aspect-[2/3] overflow-hidden bg-slate-100 dark:bg-slate-800">
+            <img src="assets/images/convocation-thumbs.jpg" alt="Celebratory double thumbs up portrait" class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-300" loading="lazy" />
+          </div>
+          <figcaption class="px-4 py-3 text-xs font-medium text-slate-600 dark:text-slate-300">Mission Accomplished</figcaption>
+        </figure>
+      </div>
+
+      <!-- Stage Photos -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+        <figure
+          role="button"
+          tabindex="0"
+          data-gallery-item
+          data-src="assets/images/convocation-stage.jpg"
+          data-caption="On stage at the Spring 2023 Convocation Ceremony"
+          class="elevate-card group cursor-pointer bg-white dark:bg-slate-900 rounded-2xl border border-slate-200/80 dark:border-slate-800 overflow-hidden shadow-sm focus:outline-none focus:ring-2 focus:ring-blue-500"
+        >
+          <div class="aspect-[2/3] overflow-hidden bg-slate-100 dark:bg-slate-800">
+            <img src="assets/images/convocation-stage.jpg" alt="Formal full-length doctoral portrait" class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-300" loading="lazy" />
+          </div>
+          <figcaption class="px-4 py-3 text-xs font-medium text-slate-600 dark:text-slate-300">Full Doctoral Gown Portrait</figcaption>
+        </figure>
+
+        <figure
+          role="button"
+          tabindex="0"
+          data-gallery-item
+          data-src="assets/images/convocation-ceremony.jpg"
+          data-caption="Spring 2023 Convocation Stage — June 21, 2023"
+          class="elevate-card group cursor-pointer bg-white dark:bg-slate-900 rounded-2xl border border-slate-200/80 dark:border-slate-800 overflow-hidden shadow-sm focus:outline-none focus:ring-2 focus:ring-blue-500"
+        >
+          <div class="aspect-[2/3] overflow-hidden bg-slate-100 dark:bg-slate-800">
+            <img src="assets/images/convocation-ceremony.jpg" alt="On stage during Concordia University convocation ceremony" class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-300" loading="lazy" />
+          </div>
+          <figcaption class="px-4 py-3 text-xs font-medium text-slate-600 dark:text-slate-300">Convocation Stage Ceremony</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Cohort Mosaic -->
+    <section class="mb-12">
+      <h2 class="font-serif-display text-2xl font-bold text-slate-900 dark:text-white mb-5">2022–2023 Ph.D. Graduates Mosaic</h2>
+      <figure
+        role="button"
+        tabindex="0"
+        data-gallery-item
+        data-src="assets/images/convocation-mosaic.png"
+        data-caption="Concordia University 2022–2023 Ph.D. Programs Graduates Composite Mosaic"
+        class="elevate-card group cursor-pointer bg-white rounded-2xl border border-slate-200/80 dark:border-slate-700 overflow-hidden shadow-sm p-3 sm:p-4 focus:outline-none focus:ring-2 focus:ring-blue-500"
+      >
+        <img src="assets/images/convocation-mosaic.png" alt="Concordia University 2022-2023 Ph.D. Programs Graduates Mosaic" class="w-full h-auto rounded-lg" loading="lazy" />
+      </figure>
+    </section>
+
+    <div>
+      <a href="index.html" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-blue-700 hover:bg-blue-800 text-white font-medium text-sm transition">
+        &larr; Back to Home
+      </a>
+    </div>
+  </main>
+
+  <!-- Lightbox Modal -->
+  <div id="lightbox" class="fixed inset-0 z-[110] hidden bg-slate-950/95 flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-label="Image Lightbox">
+    <button id="lightbox-close" type="button" aria-label="Close lightbox" class="absolute top-4 right-4 z-10 p-2.5 rounded-full bg-white/10 hover:bg-white/20 text-white transition">
+      <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" /></svg>
+    </button>
+
+    <button id="lightbox-prev" type="button" aria-label="Previous image" class="absolute left-3 sm:left-6 top-1/2 -translate-y-1/2 z-10 p-3 rounded-full bg-white/10 hover:bg-white/20 text-white transition">
+      <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" /></svg>
+    </button>
+
+    <div class="max-w-5xl max-h-[90vh] flex flex-col items-center">
+      <img id="lightbox-img" src="" alt="" class="max-h-[78vh] w-auto rounded-lg shadow-2xl object-contain" />
+      <div class="mt-4 text-center px-4">
+        <p id="lightbox-caption" class="text-sm text-slate-200"></p>
+        <p id="lightbox-counter" class="mt-1 text-xs text-slate-400 tabular-nums"></p>
+      </div>
+    </div>
+
+    <button id="lightbox-next" type="button" aria-label="Next image" class="absolute right-3 sm:right-6 top-1/2 -translate-y-1/2 z-10 p-3 rounded-full bg-white/10 hover:bg-white/20 text-white transition">
+      <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" /></svg>
+    </button>
+  </div>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-slate-500 dark:text-slate-400">
+      <p>&copy; <span data-current-year>2026</span> Nayanamana Samarasinghe, Ph.D.</p>
+      <div class="flex flex-wrap items-center gap-5">
+        <a href="index.html" class="hover:text-blue-700 dark:hover:text-blue-400 transition">Home</a>
+        <a href="academics.html" class="hover:text-blue-700 dark:hover:text-blue-400 transition">Academics</a>
+        <a href="publications.html" class="hover:text-blue-700 dark:hover:text-blue-400 transition">Publications</a>
+<!--
+        <a href="resume.html" class="hover:text-blue-700 dark:hover:text-blue-400 transition">Resume</a>
+-->
+      </div>
+    </div>
+  </footer>
+
+  <button id="scroll-top-btn" type="button" aria-label="Scroll to top" class="fixed bottom-6 right-6 z-40 p-3 rounded-full bg-blue-700 hover:bg-blue-800 text-white shadow-lg opacity-0 pointer-events-none translate-y-4 transition-all duration-200">
+    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 15l7-7 7 7" /></svg>
+  </button>
+</body>
+</html>

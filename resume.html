@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resume — Nayanamana Samarasinghe, Ph.D.</title>
+  <meta name="description" content="Curriculum Vitae and Resume of Nayanamana (Naya) Samarasinghe, Ph.D." />
+  <link rel="icon" href="assets/images/logo-naya.jpg" sizes="32x32" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:wght@600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config = { darkMode: 'class' };</script>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body class="bg-slate-50 text-slate-800 dark:bg-slate-950 dark:text-slate-100 antialiased min-h-screen flex flex-col">
+  <a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[150] focus:px-4 focus:py-2 focus:bg-blue-700 focus:text-white focus:rounded-md">
+    Skip to content
+  </a>
+
+  <!-- Header -->
+  <header class="sticky top-0 z-40 bg-white/90 dark:bg-slate-900/90 backdrop-blur-md border-b border-slate-200 dark:border-slate-800">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-3 group">
+        <img src="assets/images/logo-naya.jpg" alt="Naya logo" class="w-9 h-9 rounded-lg object-cover ring-1 ring-slate-200 dark:ring-slate-700" />
+        <div class="leading-tight">
+          <span class="block font-semibold text-slate-900 dark:text-white group-hover:text-blue-700 dark:group-hover:text-blue-400 transition">
+            Nayanamana Samarasinghe
+          </span>
+          <span class="block text-xs text-slate-500 dark:text-slate-400">Ph.D. · Security &amp; Privacy</span>
+        </div>
+      </a>
+
+      <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-7 text-sm font-medium">
+        <a href="index.html" class="nav-link text-slate-600 dark:text-slate-300 hover:text-blue-700 dark:hover:text-blue-400 transition">Home</a>
+        <a href="academics.html" class="nav-link text-slate-600 dark:text-slate-300 hover:text-blue-700 dark:hover:text-blue-400 transition">Academics</a>
+        <a href="publications.html" class="nav-link text-slate-600 dark:text-slate-300 hover:text-blue-700 dark:hover:text-blue-400 transition">Publications</a>
+        <a href="resume.html" aria-current="page" class="nav-link text-blue-700 dark:text-blue-400">Resume</a>
+        <a href="convocation.html" class="nav-link text-slate-600 dark:text-slate-300 hover:text-blue-700 dark:hover:text-blue-400 transition">Convocation</a>
+        <button type="button" data-theme-toggle class="p-2 rounded-lg text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition" aria-label="Toggle dark mode">
+          <svg data-icon-moon class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z" /></svg>
+          <svg data-icon-sun class="w-5 h-5 hidden" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m8.66-9H21M3 12H2m15.07-6.07l-.7.7M7.63 16.37l-.7.7m10.14 0l-.7-.7M7.63 7.63l-.7-.7M12 7a5 5 0 100 10 5 5 0 000-10z" /></svg>
+        </button>
+      </nav>
+
+      <div class="flex md:hidden items-center gap-1">
+        <button type="button" data-theme-toggle class="p-2 rounded-lg text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition" aria-label="Toggle dark mode">
+          <svg data-icon-moon class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z" /></svg>
+          <svg data-icon-sun class="w-5 h-5 hidden" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m8.66-9H21M3 12H2m15.07-6.07l-.7.7M7.63 16.37l-.7.7m10.14 0l-.7-.7M7.63 7.63l-.7-.7M12 7a5 5 0 100 10 5 5 0 000-10z" /></svg>
+        </button>
+        <button id="mobile-menu-open" type="button" class="p-2 rounded-lg text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 transition" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" /></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div id="mobile-drawer" class="fixed inset-0 z-50 hidden md:hidden" role="dialog" aria-modal="true" aria-label="Mobile Navigation">
+    <div id="mobile-drawer-overlay" class="fixed inset-0 bg-slate-950/50 backdrop-blur-sm"></div>
+    <div id="mobile-drawer-panel" class="fixed top-0 right-0 bottom-0 w-72 max-w-[85vw] bg-white dark:bg-slate-900 shadow-2xl transform translate-x-full flex flex-col">
+      <div class="h-16 px-5 flex items-center justify-between border-b border-slate-200 dark:border-slate-800">
+        <span class="font-semibold text-slate-900 dark:text-white">Menu</span>
+        <button id="mobile-menu-close" type="button" class="p-2 rounded-lg text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800" aria-label="Close menu">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" /></svg>
+        </button>
+      </div>
+      <nav class="p-4 flex flex-col gap-1 text-base font-medium">
+        <a href="index.html" class="px-4 py-3 rounded-lg text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">Home</a>
+        <a href="academics.html" class="px-4 py-3 rounded-lg text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">Academic Achievements</a>
+        <a href="publications.html" class="px-4 py-3 rounded-lg text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">Publications</a>
+        <a href="resume.html" aria-current="page" class="px-4 py-3 rounded-lg bg-blue-50 dark:bg-blue-950/60 text-blue-700 dark:text-blue-300">Resume</a>
+        <a href="convocation.html" class="px-4 py-3 rounded-lg text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">Ph.D. Convocation</a>
+      </nav>
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  <main id="main-content" class="flex-1 max-w-5xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14">
+    <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8 no-print">
+      <div>
+        <p class="text-xs font-semibold uppercase tracking-wider text-blue-700 dark:text-blue-400">Curriculum Vitae</p>
+        <h1 class="mt-2 font-serif-display text-3xl sm:text-4xl font-bold text-slate-900 dark:text-white">Resume</h1>
+      </div>
+      <div class="flex flex-wrap gap-2.5">
+        <a href="assets/resume/naya_resume.pdf" download class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-700 hover:bg-blue-800 text-white text-sm font-medium shadow-sm transition">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" /></svg>
+          Download PDF
+        </a>
+        <button type="button" onclick="window.print()" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-900 dark:text-white text-sm font-medium transition">
+          Print View
+        </button>
+      </div>
+    </div>
+
+    <!-- Formatted HTML Resume -->
+    <article class="print-reset bg-white dark:bg-slate-900 rounded-2xl border border-slate-200/80 dark:border-slate-800 shadow-sm p-6 sm:p-10 space-y-10">
+      <!-- Resume Header -->
+      <header class="border-b border-slate-200 dark:border-slate-800 pb-6">
+        <h2 class="font-serif-display text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white">Nayanamana (Naya) Samarasinghe</h2>
+        <div class="mt-3 flex flex-wrap gap-x-6 gap-y-2 text-sm text-slate-600 dark:text-slate-300">
+          <a href="https://www.linkedin.com/in/nayanamana" target="_blank" rel="noreferrer noopener" class="text-blue-700 dark:text-blue-400 hover:underline">linkedin.com/in/nayanamana</a>
+          <a href="tel:8483097033" class="tabular-nums hover:text-blue-700 dark:hover:text-blue-400">848-309-7033</a>
+          <a href="mailto:nayanamana@yahoo.com" class="hover:text-blue-700 dark:hover:text-blue-400">nayanamana@yahoo.com</a>
+          <a href="mailto:n_samara@ciise.concordia.ca" class="hover:text-blue-700 dark:hover:text-blue-400">n_samara@ciise.concordia.ca</a>
+        </div>
+      </header>
+
+      <!-- Summary -->
+      <section>
+        <h3 class="text-xs font-bold uppercase tracking-widest text-blue-700 dark:text-blue-400 mb-3">Summary</h3>
+        <p class="text-slate-700 dark:text-slate-300 leading-relaxed">
+          Detail-oriented privacy/security professional with 6 years of exposure to academic research and 15+ years of experience in software, systems, and site reliability engineering. Excellent communicator, critical thinker, and thrives in fast-paced and challenging environments where accuracy and efficiency matter.
+        </p>
+      </section>
+
+      <!-- Skills -->
+      <section>
+        <h3 class="text-xs font-bold uppercase tracking-widest text-blue-700 dark:text-blue-400 mb-4">Skills</h3>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-5 text-sm">
+          <div>
+            <h4 class="font-semibold text-slate-900 dark:text-white mb-2">Languages &amp; Web</h4>
+            <div class="flex flex-wrap gap-1.5">
+              <span class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Python</span>
+              <span class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Perl</span>
+              <span class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">C#</span>
+              <span class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">JavaScript</span>
+              <span class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">NodeJS</span>
+              <span class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">AngularJS</span>
+              <span class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">HTML</span>
+              <span class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">CSS</span>
+              <span class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">XML</span>
+              <span class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Bash</span>
+              <span class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">SQL</span>
+            </div>
+          </div>
+
+          <div>
+            <h4 class="font-semibold text-slate-900 dark:text-white mb-2">Security &amp; Privacy</h4>
+            <div class="flex flex-wrap gap-1.5">
+              <span class="px-2.5 py-1 rounded-md bg-blue-50 dark:bg-blue-950/60 text-blue-800 dark:text-blue-300">Wireshark</span>
+              <span class="px-2.5 py-1 rounded-md bg-blue-50 dark:bg-blue-950/60 text-blue-800 dark:text-blue-300">Burp Suite</span>
+              <span class="px-2.5 py-1 rounded-md bg-blue-50 dark:bg-blue-950/60 text-blue-800 dark:text-blue-300">Nmap</span>
+              <span class="px-2.5 py-1 rounded-md bg-blue-50 dark:bg-blue-950/60 text-blue-800 dark:text-blue-300">Kali Linux</span>
+              <span class="px-2.5 py-1 rounded-md bg-blue-50 dark:bg-blue-950/60 text-blue-800 dark:text-blue-300">OWASP</span>
+              <span class="px-2.5 py-1 rounded-md bg-blue-50 dark:bg-blue-950/60 text-blue-800 dark:text-blue-300">VirusTotal</span>
+              <span class="px-2.5 py-1 rounded-md bg-blue-50 dark:bg-blue-950/60 text-blue-800 dark:text-blue-300">SSL/TLS</span>
+              <span class="px-2.5 py-1 rounded-md bg-blue-50 dark:bg-blue-950/60 text-blue-800 dark:text-blue-300">DAST / SAST</span>
+              <span class="px-2.5 py-1 rounded-md bg-blue-50 dark:bg-blue-950/60 text-blue-800 dark:text-blue-300">Penetration Testing</span>
+              <span class="px-2.5 py-1 rounded-md bg-blue-50 dark:bg-blue-950/60 text-blue-800 dark:text-blue-300">Cryptography</span>
+              <span class="px-2.5 py-1 rounded-md bg-blue-50 dark:bg-blue-950/60 text-blue-800 dark:text-blue-300">Encryption</span>
+            </div>
+          </div>
+
+          <div>
+            <h4 class="font-semibold text-slate-900 dark:text-white mb-2">Cloud, DevOps &amp; Observability</h4>
+            <div class="flex flex-wrap gap-1.5">
+              <span class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Docker</span>
+              <span class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Kubernetes</span>
+              <span class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Ansible</span>
+              <span class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Azure</span>
+              <span class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">AppDynamics</span>
+              <span class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Observability</span>
+              <span class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Grafana</span>
+              <span class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Tempo</span>
+              <span class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Prometheus</span>
+              <span class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Jaeger</span>
+              <span class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Splunk</span>
+              <span class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">CI/CD</span>
+              <span class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">ServiceNow</span>
+            </div>
+          </div>
+
+          <div>
+            <h4 class="font-semibold text-slate-900 dark:text-white mb-2">Systems, Data &amp; Practices</h4>
+            <div class="flex flex-wrap gap-1.5">
+              <span class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Distributed Systems</span>
+              <span class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Microservices</span>
+              <span class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">HTTP / JSON / gRPC</span>
+              <span class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">TCP/IP &amp; DNS</span>
+              <span class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">UNIX</span>
+              <span class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">DB2 / MySQL</span>
+              <span class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Apache / Tomcat</span>
+              <span class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Selenium</span>
+              <span class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">NumPy / ML</span>
+              <span class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Git / Agile / Scrum</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Professional Experience -->
+      <section>
+        <h3 class="text-xs font-bold uppercase tracking-widest text-blue-700 dark:text-blue-400 mb-5">Professional Experience</h3>
+        <div class="space-y-8">
+          <!-- Morgan Stanley -->
+          <div>
+            <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
+              <h4 class="text-lg font-bold text-slate-900 dark:text-white">
+                Application Performance Specialist / SRE · <span class="text-blue-700 dark:text-blue-400">Morgan Stanley</span>
+              </h4>
+              <span class="text-sm text-slate-500 dark:text-slate-400 tabular-nums">Montreal, Canada · 09/2011 – Current</span>
+            </div>
+            <ul class="mt-3 list-disc list-inside space-y-1.5 text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
+              <li>Designed/developed applications (e.g., CMS/REST APIs), allowing easy integrations with firm’s systems.</li>
+              <li>Deployed scalable infrastructure (e.g., Docker, Kubernetes in private/public cloud), increasing efficiency of deployments.</li>
+              <li>Led the team to migrate vendor-specific APM products (e.g., AppDynamics) to open-source solutions (e.g., Observability) for monitoring distributed systems, saving <strong>$1,000,000+</strong> to the firm.</li>
+              <li>Coordinated between teams to develop authorization/entitlement models, improving the security of firm’s systems.</li>
+              <li>Built Splunk operational dashboards that enhanced the visualization of health in monitored applications for stakeholders.</li>
+              <li>Decommissioned 3 legacy systems and replaced them with state-of-the-art solutions, eliminating risks from potential security issues (e.g., zero-day vulnerabilities) and minimizing technical debt.</li>
+            </ul>
+          </div>
+
+          <!-- Concordia -->
+          <div>
+            <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
+              <h4 class="text-lg font-bold text-slate-900 dark:text-white">
+                Researcher (Security / Privacy) · <span class="text-blue-700 dark:text-blue-400">CIISE, Concordia University</span>
+              </h4>
+              <span class="text-sm text-slate-500 dark:text-slate-400 tabular-nums">Montreal, Canada · 09/2017 – 04/2023</span>
+            </div>
+            <ul class="mt-3 list-disc list-inside space-y-1.5 text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
+              <li>Researched privacy issues (tracking, session replay) in online services (websites, Android apps) — observed more than 4% of analyzed hospital websites expose PII and are non-compliant with privacy regulations (GDPR, CCPA, HIPAA).</li>
+              <li>Tested essential websites and examined networked devices using vulnerability scanning/network monitoring tools — found vulnerabilities (XSS, SSRF, SQL Injection) in 400+ websites and weak TLS ciphersuites in networked devices.</li>
+              <li>Implemented 6 tools to identify security/privacy issues in websites/mobile apps, and open-sourced them to the community.</li>
+              <li>Published research findings at top-tier conferences (TheWebConf, CCS) on PII exposure from government websites/Android apps and 23% of evaluated Android apps using custom encryption (<a href="publications.html" class="text-blue-700 dark:text-blue-400 underline">see full publication list</a>).</li>
+            </ul>
+          </div>
+
+          <!-- NTT Data -->
+          <div>
+            <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
+              <h4 class="text-lg font-bold text-slate-900 dark:text-white">
+                Programmer Analyst · <span class="text-blue-700 dark:text-blue-400">NTT Data</span>
+              </h4>
+              <span class="text-sm text-slate-500 dark:text-slate-400 tabular-nums">Halifax, Canada · 09/2005 – 08/2011</span>
+            </div>
+            <ul class="mt-3 list-disc list-inside space-y-1.5 text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
+              <li>Developed tools and supported the monitoring of large-scale applications/infrastructure, reducing the mean time to resolution (MTTR) of outages by <strong>75%</strong>; performed debugging and troubleshooting of system issues.</li>
+            </ul>
+          </div>
+
+          <!-- Virtusa -->
+          <div>
+            <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
+              <h4 class="text-lg font-bold text-slate-900 dark:text-white">
+                Senior Software Engineer · <span class="text-blue-700 dark:text-blue-400">Virtusa</span>
+              </h4>
+              <span class="text-sm text-slate-500 dark:text-slate-400 tabular-nums">Colombo, Sri Lanka · 02/2000 – 09/2002</span>
+            </div>
+            <ul class="mt-3 list-disc list-inside space-y-1.5 text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
+              <li>Increased business operational efficiency by <strong>60%</strong> for high-profile clients by designing, developing, integrating, and deploying large-scale client-server and web applications.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Education -->
+      <section>
+        <h3 class="text-xs font-bold uppercase tracking-widest text-blue-700 dark:text-blue-400 mb-4">Education</h3>
+        <div class="space-y-3 text-sm">
+          <div class="flex flex-col sm:flex-row sm:justify-between">
+            <div><strong class="text-slate-900 dark:text-white">Doctor of Philosophy</strong>, Information &amp; Systems Engineering (Security/Privacy) — Concordia University</div>
+            <span class="text-slate-500 dark:text-slate-400 tabular-nums">Montreal · 09/2017 – 11/2022</span>
+          </div>
+          <div class="flex flex-col sm:flex-row sm:justify-between">
+            <div><strong class="text-slate-900 dark:text-white">Master of Engineering</strong>, Information Systems Security — Concordia University</div>
+            <span class="text-slate-500 dark:text-slate-400 tabular-nums">Montreal · 09/2015 – 12/2016</span>
+          </div>
+          <div class="flex flex-col sm:flex-row sm:justify-between">
+            <div><strong class="text-slate-900 dark:text-white">Master of Science</strong>, Computer Science — University of Ottawa</div>
+            <span class="text-slate-500 dark:text-slate-400 tabular-nums">Ottawa · 01/2004 – 09/2005</span>
+          </div>
+          <div class="flex flex-col sm:flex-row sm:justify-between">
+            <div><strong class="text-slate-900 dark:text-white">Bachelor of Science</strong>, Computer Science — University of Colombo</div>
+            <span class="text-slate-500 dark:text-slate-400 tabular-nums">Colombo · 05/1995 – 09/1999</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Certifications -->
+      <section>
+        <h3 class="text-xs font-bold uppercase tracking-widest text-blue-700 dark:text-blue-400 mb-3">Certifications</h3>
+        <p class="text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
+          Microsoft Certified: Azure Fundamentals &nbsp;|&nbsp; Certified Information Privacy Professional / United States (CIPP/US) &nbsp;|&nbsp; Certified Information Privacy Manager (CIPM) &nbsp;|&nbsp; Information Technology Infrastructure Library (ITIL) – V2
+        </p>
+      </section>
+    </article>
+
+    <!-- Embedded PDF Preview -->
+    <section class="mt-10 no-print">
+      <h2 class="font-serif-display text-2xl font-bold text-slate-900 dark:text-white mb-4">Original PDF Document</h2>
+      <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200/80 dark:border-slate-800 shadow-sm overflow-hidden">
+        <object data="assets/resume/naya_resume.pdf" type="application/pdf" class="w-full h-[760px]" aria-label="Embedded PDF of Nayanamana Samarasinghe Resume">
+          <div class="p-8 text-center">
+            <p class="text-slate-600 dark:text-slate-300 mb-4">Your browser cannot display the embedded PDF directly.</p>
+            <a href="assets/resume/naya_resume.pdf" target="_blank" rel="noreferrer noopener" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-700 text-white text-sm font-medium hover:bg-blue-800 transition">
+              Open Resume PDF
+            </a>
+          </div>
+        </object>
+      </div>
+    </section>
+
+    <div class="mt-12 no-print">
+      <a href="index.html" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-blue-700 hover:bg-blue-800 text-white font-medium text-sm transition">
+        &larr; Back to Home
+      </a>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-slate-500 dark:text-slate-400">
+      <p>&copy; <span data-current-year>2026</span> Nayanamana Samarasinghe, Ph.D.</p>
+      <div class="flex flex-wrap items-center gap-5">
+        <a href="index.html" class="hover:text-blue-700 dark:hover:text-blue-400 transition">Home</a>
+        <a href="academics.html" class="hover:text-blue-700 dark:hover:text-blue-400 transition">Academics</a>
+        <a href="publications.html" class="hover:text-blue-700 dark:hover:text-blue-400 transition">Publications</a>
+        <a href="convocation.html" class="hover:text-blue-700 dark:hover:text-blue-400 transition">Convocation</a>
+      </div>
+    </div>
+  </footer>
+
+  <button id="scroll-top-btn" type="button" aria-label="Scroll to top" class="fixed bottom-6 right-6 z-40 p-3 rounded-full bg-blue-700 hover:bg-blue-800 text-white shadow-lg opacity-0 pointer-events-none translate-y-4 transition-all duration-200">
+    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 15l7-7 7 7" /></svg>
+  </button>
+</body>
+</html>

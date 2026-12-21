@@ -1,0 +1,525 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Publications — Nayanamana Samarasinghe, Ph.D.</title>
+  <meta name="description" content="Peer-reviewed security and privacy publications, theses, BibTeX citations, and press coverage for Nayanamana Samarasinghe, Ph.D." />
+  <link rel="icon" href="assets/images/logo-naya.jpg" sizes="32x32" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:wght@600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config = { darkMode: 'class' };</script>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/publications.js" defer></script>
+</head>
+<body class="bg-slate-50 text-slate-800 dark:bg-slate-950 dark:text-slate-100 antialiased min-h-screen flex flex-col">
+  <a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[150] focus:px-4 focus:py-2 focus:bg-blue-700 focus:text-white focus:rounded-md">
+    Skip to content
+  </a>
+
+  <!-- Header -->
+  <header class="sticky top-0 z-40 bg-white/90 dark:bg-slate-900/90 backdrop-blur-md border-b border-slate-200 dark:border-slate-800">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-3 group">
+        <img src="assets/images/logo-naya.jpg" alt="Naya logo" class="w-9 h-9 rounded-lg object-cover ring-1 ring-slate-200 dark:ring-slate-700" />
+        <div class="leading-tight">
+          <span class="block font-semibold text-slate-900 dark:text-white group-hover:text-blue-700 dark:group-hover:text-blue-400 transition">
+            Nayanamana Samarasinghe
+          </span>
+          <span class="block text-xs text-slate-500 dark:text-slate-400">Ph.D. · Security &amp; Privacy</span>
+        </div>
+      </a>
+
+      <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-7 text-sm font-medium">
+        <a href="index.html" class="nav-link text-slate-600 dark:text-slate-300 hover:text-blue-700 dark:hover:text-blue-400 transition">Home</a>
+        <a href="academics.html" class="nav-link text-slate-600 dark:text-slate-300 hover:text-blue-700 dark:hover:text-blue-400 transition">Academics</a>
+        <a href="publications.html" aria-current="page" class="nav-link text-blue-700 dark:text-blue-400">Publications</a>
+<!--
+        <a href="resume.html" class="nav-link text-slate-600 dark:text-slate-300 hover:text-blue-700 dark:hover:text-blue-400 transition">Resume</a>
+-->
+        <a href="convocation.html" class="nav-link text-slate-600 dark:text-slate-300 hover:text-blue-700 dark:hover:text-blue-400 transition">Convocation</a>
+        <button type="button" data-theme-toggle class="p-2 rounded-lg text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition" aria-label="Toggle dark mode">
+          <svg data-icon-moon class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z" /></svg>
+          <svg data-icon-sun class="w-5 h-5 hidden" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m8.66-9H21M3 12H2m15.07-6.07l-.7.7M7.63 16.37l-.7.7m10.14 0l-.7-.7M7.63 7.63l-.7-.7M12 7a5 5 0 100 10 5 5 0 000-10z" /></svg>
+        </button>
+      </nav>
+
+      <div class="flex md:hidden items-center gap-1">
+        <button type="button" data-theme-toggle class="p-2 rounded-lg text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition" aria-label="Toggle dark mode">
+          <svg data-icon-moon class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z" /></svg>
+          <svg data-icon-sun class="w-5 h-5 hidden" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m8.66-9H21M3 12H2m15.07-6.07l-.7.7M7.63 16.37l-.7.7m10.14 0l-.7-.7M7.63 7.63l-.7-.7M12 7a5 5 0 100 10 5 5 0 000-10z" /></svg>
+        </button>
+        <button id="mobile-menu-open" type="button" class="p-2 rounded-lg text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 transition" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" /></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div id="mobile-drawer" class="fixed inset-0 z-50 hidden md:hidden" role="dialog" aria-modal="true" aria-label="Mobile Navigation">
+    <div id="mobile-drawer-overlay" class="fixed inset-0 bg-slate-950/50 backdrop-blur-sm"></div>
+    <div id="mobile-drawer-panel" class="fixed top-0 right-0 bottom-0 w-72 max-w-[85vw] bg-white dark:bg-slate-900 shadow-2xl transform translate-x-full flex flex-col">
+      <div class="h-16 px-5 flex items-center justify-between border-b border-slate-200 dark:border-slate-800">
+        <span class="font-semibold text-slate-900 dark:text-white">Menu</span>
+        <button id="mobile-menu-close" type="button" class="p-2 rounded-lg text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800" aria-label="Close menu">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" /></svg>
+        </button>
+      </div>
+      <nav class="p-4 flex flex-col gap-1 text-base font-medium">
+        <a href="index.html" class="px-4 py-3 rounded-lg text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">Home</a>
+        <a href="academics.html" class="px-4 py-3 rounded-lg text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">Academic Achievements</a>
+        <a href="publications.html" aria-current="page" class="px-4 py-3 rounded-lg bg-blue-50 dark:bg-blue-950/60 text-blue-700 dark:text-blue-300">Publications</a>
+<!--
+        <a href="resume.html" class="px-4 py-3 rounded-lg text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">Resume</a>
+-->
+        <a href="convocation.html" class="px-4 py-3 rounded-lg text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">Ph.D. Convocation</a>
+      </nav>
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  <main id="main-content" class="flex-1 max-w-5xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14">
+    <header class="mb-8">
+      <p class="text-xs font-semibold uppercase tracking-wider text-blue-700 dark:text-blue-400">Research Output</p>
+      <h1 class="mt-2 font-serif-display text-3xl sm:text-4xl font-bold text-slate-900 dark:text-white">
+        Publications
+      </h1>
+      <p class="mt-3 text-slate-600 dark:text-slate-400 max-w-2xl">
+        Peer-reviewed papers across top security, privacy, and web conferences and journals, alongside theses and media coverage.
+      </p>
+    </header>
+
+    <!-- Search & Filter Controls -->
+    <div class="bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 rounded-2xl p-4 sm:p-5 shadow-sm mb-8 space-y-4">
+      <div class="flex flex-col sm:flex-row gap-3">
+        <div class="relative flex-1">
+          <svg class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M17 11a6 6 0 11-12 0 6 6 0 0112 0z" /></svg>
+          <input id="pub-search" type="search" placeholder="Search title, author, venue, or keyword..." class="w-full pl-10 pr-4 py-2 rounded-lg border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-sm text-slate-900 dark:text-white placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-blue-500" />
+        </div>
+        <select id="pub-year" aria-label="Filter by year" class="px-3.5 py-2 rounded-lg border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-sm text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-blue-500">
+          <option value="all">All years</option>
+          <option value="2022">2022</option>
+          <option value="2021">2021</option>
+          <option value="2019">2019</option>
+          <option value="2017">2017</option>
+          <option value="2005">2005</option>
+        </select>
+      </div>
+
+      <div class="flex flex-wrap items-center justify-between gap-3">
+        <div class="flex flex-wrap gap-2" role="group" aria-label="Filter publications by venue or topic">
+          <button type="button" data-filter-btn="all" aria-pressed="true" class="px-3.5 py-1.5 rounded-full text-sm font-medium bg-blue-700 text-white dark:bg-blue-600 shadow-sm transition">All</button>
+          <button type="button" data-filter-btn="journal" aria-pressed="false" class="px-3.5 py-1.5 rounded-full text-sm font-medium bg-slate-100 text-slate-700 hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-300 dark:hover:bg-slate-700 transition">Journal</button>
+          <button type="button" data-filter-btn="conference" aria-pressed="false" class="px-3.5 py-1.5 rounded-full text-sm font-medium bg-slate-100 text-slate-700 hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-300 dark:hover:bg-slate-700 transition">Conference</button>
+          <button type="button" data-filter-btn="workshop" aria-pressed="false" class="px-3.5 py-1.5 rounded-full text-sm font-medium bg-slate-100 text-slate-700 hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-300 dark:hover:bg-slate-700 transition">Workshop</button>
+          <button type="button" data-filter-btn="privacy" aria-pressed="false" class="px-3.5 py-1.5 rounded-full text-sm font-medium bg-slate-100 text-slate-700 hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-300 dark:hover:bg-slate-700 transition">Web Privacy</button>
+          <button type="button" data-filter-btn="tls" aria-pressed="false" class="px-3.5 py-1.5 rounded-full text-sm font-medium bg-slate-100 text-slate-700 hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-300 dark:hover:bg-slate-700 transition">TLS / IoT</button>
+        </div>
+        <span id="pub-count" class="text-xs font-medium text-slate-500 dark:text-slate-400 tabular-nums">Showing 10 of 10 publications</span>
+      </div>
+    </div>
+
+    <!-- Publications List -->
+    <div id="pub-list" class="space-y-4">
+
+      <!-- 1. eCrime 2022 -->
+      <article data-pub-card data-type="conference" data-topic="phishing security" data-year="2022" class="bg-white dark:bg-slate-900 rounded-xl border border-slate-200/80 dark:border-slate-800 p-6 shadow-sm">
+        <div class="flex flex-wrap items-center gap-2 mb-2">
+          <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-indigo-50 dark:bg-indigo-950/70 text-indigo-700 dark:text-indigo-300">Conference</span>
+          <span class="text-xs font-semibold text-slate-500 dark:text-slate-400 tabular-nums">2022 · APWG eCrime</span>
+        </div>
+        <h2 class="text-lg font-bold text-slate-900 dark:text-white leading-snug">
+          <a href="assets/publications/phishing-eCrime-2022.pdf" target="_blank" rel="noreferrer noopener" class="hover:text-blue-700 dark:hover:text-blue-400 transition">
+            Leaky Kits: The Increased Risk of Data Exposure from Phishing Kits
+          </a>
+        </h2>
+        <p class="mt-1.5 text-sm text-slate-600 dark:text-slate-300">
+          B. Tejaswi, <strong class="text-slate-900 dark:text-white">N. Samarasinghe</strong>, S. Pourali, M. Mannan, A. Youssef.
+        </p>
+        <p class="mt-1 text-sm text-slate-500 dark:text-slate-400 italic">APWG Symposium on Electronic Crime Research (eCrime 2022).</p>
+        <div class="mt-4 flex flex-wrap items-center gap-2.5">
+          <a href="assets/publications/phishing-eCrime-2022.pdf" target="_blank" rel="noreferrer noopener" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold bg-blue-50 dark:bg-blue-950/70 text-blue-700 dark:text-blue-300 hover:bg-blue-100 dark:hover:bg-blue-900/70 transition">PDF</a>
+          <button type="button" data-cite-key="tejaswi2022leaky" data-cite-title="Leaky Kits (eCrime 2022)" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 transition">BibTeX</button>
+          <button type="button" data-toggle-details="details-ecrime" aria-expanded="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
+            <span data-toggle-label>Key findings</span>
+            <svg class="w-3.5 h-3.5 transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg>
+          </button>
+        </div>
+        <div id="details-ecrime" class="pub-details">
+          <p class="mt-4 pt-4 border-t border-slate-100 dark:border-slate-800 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+            Analyzed 4,238 distinct phishing kits collected over 15 months using a custom CLI PHP execution framework. Found 3.9% contained backdoors, 15.8% wrote stolen PII to plaintext files (5.6% unrestricted on live servers, exposing 178,504 passwords and 133,248 emails), 11.7% contained hardcoded Telegram bots, and 64% exhibited security vulnerabilities such as insecure file operations and SQL injection.
+          </p>
+        </div>
+      </article>
+
+      <!-- 2. CCS 2022 -->
+      <article data-pub-card data-type="conference" data-topic="privacy android security" data-year="2022" class="bg-white dark:bg-slate-900 rounded-xl border border-slate-200/80 dark:border-slate-800 p-6 shadow-sm">
+        <div class="flex flex-wrap items-center gap-2 mb-2">
+          <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-indigo-50 dark:bg-indigo-950/70 text-indigo-700 dark:text-indigo-300">Conference · Top-Tier</span>
+          <span class="text-xs font-semibold text-slate-500 dark:text-slate-400 tabular-nums">2022 · ACM CCS</span>
+        </div>
+        <h2 class="text-lg font-bold text-slate-900 dark:text-white leading-snug">
+          <a href="assets/publications/ThirdEye-CCS2022.pdf" target="_blank" rel="noreferrer noopener" class="hover:text-blue-700 dark:hover:text-blue-400 transition">
+            Hidden in Plain Sight: Exploring Encrypted Channels in Android Apps
+          </a>
+        </h2>
+        <p class="mt-1.5 text-sm text-slate-600 dark:text-slate-300">
+          S. Pourali, <strong class="text-slate-900 dark:text-white">N. Samarasinghe</strong>, M. Mannan.
+        </p>
+        <p class="mt-1 text-sm text-slate-500 dark:text-slate-400 italic">ACM Conference on Computer and Communications Security (CCS 2022).</p>
+        <div class="mt-4 flex flex-wrap items-center gap-2.5">
+          <a href="assets/publications/ThirdEye-CCS2022.pdf" target="_blank" rel="noreferrer noopener" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-blue-50 dark:bg-blue-950/70 text-blue-700 dark:text-blue-300 hover:bg-blue-100 dark:hover:bg-blue-900/70 transition">PDF</a>
+          <button type="button" data-cite-key="pourali2022thirdeye" data-cite-title="Hidden in Plain Sight (CCS 2022)" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 transition">BibTeX</button>
+          <button type="button" data-toggle-details="details-ccs" aria-expanded="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
+            <span data-toggle-label>Key findings</span>
+            <svg class="w-3.5 h-3.5 transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg>
+          </button>
+        </div>
+        <div id="details-ccs" class="pub-details">
+          <p class="mt-4 pt-4 border-t border-slate-100 dark:border-slate-800 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+            Designed and implemented <em>ThirdEye</em> to detect privacy leaks over non-standard TCP/UDP protocols, custom encryption layers, and shared storage covert channels. Evaluating 12,598 top Android apps revealed 22.92% (2,887) used custom encryption, with 85.38% (2,465/2,887) transmitting fingerprintable device data and 299 sending insecure encrypted payloads over plain HTTP/non-HTTP.
+          </p>
+        </div>
+      </article>
+
+      <!-- 3. DPM 2022 -->
+      <article data-pub-card data-type="workshop" data-topic="privacy android" data-year="2022" class="bg-white dark:bg-slate-900 rounded-xl border border-slate-200/80 dark:border-slate-800 p-6 shadow-sm">
+        <div class="flex flex-wrap items-center gap-2 mb-2">
+          <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-teal-50 dark:bg-teal-950/70 text-teal-700 dark:text-teal-300">Workshop</span>
+          <span class="text-xs font-semibold text-slate-500 dark:text-slate-400 tabular-nums">2022 · DPM (ESORICS)</span>
+        </div>
+        <h2 class="text-lg font-bold text-slate-900 dark:text-white leading-snug">
+          <a href="assets/publications/Religious-sites-DPM2022.pdf" target="_blank" rel="noreferrer noopener" class="hover:text-blue-700 dark:hover:text-blue-400 transition">
+            No Salvation from Trackers: Privacy Analysis of Religious Websites and Mobile Apps
+          </a>
+        </h2>
+        <p class="mt-1.5 text-sm text-slate-600 dark:text-slate-300">
+          <strong class="text-slate-900 dark:text-white">N. Samarasinghe</strong>, P. Kapoor, M. Mannan, A. Youssef.
+        </p>
+        <p class="mt-1 text-sm text-slate-500 dark:text-slate-400 italic">Workshop on Data Privacy Management (DPM, co-located with ESORICS 2022).</p>
+        <div class="mt-4 flex flex-wrap items-center gap-2.5">
+          <a href="assets/publications/Religious-sites-DPM2022.pdf" target="_blank" rel="noreferrer noopener" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-blue-50 dark:bg-blue-950/70 text-blue-700 dark:text-blue-300 hover:bg-blue-100 dark:hover:bg-blue-900/70 transition">PDF</a>
+          <button type="button" data-cite-key="samarasinghe2022religious" data-cite-title="No Salvation from Trackers (DPM 2022)" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 transition">BibTeX</button>
+          <button type="button" data-toggle-details="details-dpm" aria-expanded="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
+            <span data-toggle-label>Key findings</span>
+            <svg class="w-3.5 h-3.5 transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg>
+          </button>
+        </div>
+        <div id="details-dpm" class="pub-details">
+          <p class="mt-4 pt-4 border-t border-slate-100 dark:border-slate-800 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+            First global-scale privacy and security audit of 62,373 religious websites and 1,454 Android apps. Google trackers appeared on 32% of websites and 78% of Android apps. 198 sites embedded session replay scripts (FullStory, Yandex, Inspectlet, Lucky Orange), 19 sites showed SQLi/XSS/SSRF/Path Traversal vulnerabilities, and 69 sites plus 29 apps were flagged malicious by VirusTotal.
+          </p>
+        </div>
+      </article>
+
+      <!-- 4. WTMC 2022 -->
+      <article data-pub-card data-type="workshop" data-topic="privacy" data-year="2022" class="bg-white dark:bg-slate-900 rounded-xl border border-slate-200/80 dark:border-slate-800 p-6 shadow-sm">
+        <div class="flex flex-wrap items-center gap-2 mb-2">
+          <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-teal-50 dark:bg-teal-950/70 text-teal-700 dark:text-teal-300">Workshop</span>
+          <span class="text-xs font-semibold text-slate-500 dark:text-slate-400 tabular-nums">2022 · WTMC (IEEE EuroS&amp;P)</span>
+        </div>
+        <h2 class="text-lg font-bold text-slate-900 dark:text-white leading-snug">
+          <a href="assets/publications/hospitals-privacy-wtmc22.pdf" target="_blank" rel="noreferrer noopener" class="hover:text-blue-700 dark:hover:text-blue-400 transition">
+            Got Sick and Tracked: Privacy Analysis of Hospital Websites
+          </a>
+        </h2>
+        <p class="mt-1.5 text-sm text-slate-600 dark:text-slate-300">
+          X. Yu, <strong class="text-slate-900 dark:text-white">N. Samarasinghe</strong>, M. Mannan, A. Youssef.
+        </p>
+        <p class="mt-1 text-sm text-slate-500 dark:text-slate-400 italic">Workshop on Traffic Measurements for Cybersecurity (WTMC 2022), co-located with IEEE EuroS&amp;P 2022.</p>
+        <div class="mt-4 flex flex-wrap items-center gap-2.5">
+          <a href="assets/publications/hospitals-privacy-wtmc22.pdf" target="_blank" rel="noreferrer noopener" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-blue-50 dark:bg-blue-950/70 text-blue-700 dark:text-blue-300 hover:bg-blue-100 dark:hover:bg-blue-900/70 transition">PDF</a>
+          <button type="button" data-cite-key="yu2022hospitals" data-cite-title="Got Sick and Tracked (WTMC 2022)" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 transition">BibTeX</button>
+          <button type="button" data-toggle-details="details-wtmc" aria-expanded="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
+            <span data-toggle-label>Key findings</span>
+            <svg class="w-3.5 h-3.5 transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg>
+          </button>
+        </div>
+        <div id="details-wtmc" class="pub-details">
+          <p class="mt-4 pt-4 border-t border-slate-100 dark:border-slate-800 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+            Crawled 19,483 hospital websites across 152 countries. Over half (10,417, 53.5%) included third-party tracking scripts or cookies, 699 deployed session replay services (FullStory, Yandex, Hotjar) that leaked sensitive user/medical information, and 33 hospital websites were flagged malicious by at least 3 VirusTotal engines.
+          </p>
+        </div>
+      </article>
+
+      <!-- 5. WWW 2022 -->
+      <article data-pub-card data-type="conference" data-topic="privacy android" data-year="2022" class="bg-white dark:bg-slate-900 rounded-xl border border-slate-200/80 dark:border-slate-800 p-6 shadow-sm">
+        <div class="flex flex-wrap items-center gap-2 mb-2">
+          <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-indigo-50 dark:bg-indigo-950/70 text-indigo-700 dark:text-indigo-300">Conference · Top-Tier</span>
+          <span class="text-xs font-semibold text-slate-500 dark:text-slate-400 tabular-nums">2022 · TheWebConf (WWW)</span>
+        </div>
+        <h2 class="text-lg font-bold text-slate-900 dark:text-white leading-snug">
+          <a href="assets/publications/govt-privacy-WWW2022.pdf" target="_blank" rel="noreferrer noopener" class="hover:text-blue-700 dark:hover:text-blue-400 transition">
+            Et tu, Brute? Privacy Analysis of Government Websites and Mobile Apps
+          </a>
+        </h2>
+        <p class="mt-1.5 text-sm text-slate-600 dark:text-slate-300">
+          <strong class="text-slate-900 dark:text-white">N. Samarasinghe</strong>, A. Adhikari, M. Mannan, A. Youssef.
+        </p>
+        <p class="mt-1 text-sm text-slate-500 dark:text-slate-400 italic">The Web Conference (WWW 2022).</p>
+        <div class="mt-4 flex flex-wrap items-center gap-2.5">
+          <a href="assets/publications/govt-privacy-WWW2022.pdf" target="_blank" rel="noreferrer noopener" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-blue-50 dark:bg-blue-950/70 text-blue-700 dark:text-blue-300 hover:bg-blue-100 dark:hover:bg-blue-900/70 transition">PDF</a>
+          <a href="https://www.youtube.com/watch?v=zFVUdOSt6-0" target="_blank" rel="noreferrer noopener" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg text-xs font-semibold bg-rose-50 dark:bg-rose-950/60 text-rose-700 dark:text-rose-300 hover:bg-rose-100 dark:hover:bg-rose-900/70 transition">Watch Talk</a>
+          <button type="button" data-cite-key="samarasinghe2022govt" data-cite-title="Et tu, Brute? (WWW 2022)" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 transition">BibTeX</button>
+          <button type="button" data-toggle-details="details-www" aria-expanded="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
+            <span data-toggle-label>Key findings</span>
+            <svg class="w-3.5 h-3.5 transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg>
+          </button>
+        </div>
+        <div id="details-www" class="pub-details">
+          <p class="mt-4 pt-4 border-t border-slate-100 dark:border-slate-800 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+            Evaluated 150,244 government websites (206 countries) and 1,166 Android apps (71 countries). Found Google trackers on 17% of government websites and 37% of apps, YouTube cookies expiring in year 9999 on 13% of sites, sensitive PII/credential leaks in 27% of apps, and 304 sites plus 40 apps flagged malicious by VirusTotal.
+          </p>
+        </div>
+      </article>
+
+      <!-- 6. Computers & Security 2021 -->
+      <article data-pub-card data-type="journal" data-topic="phishing security" data-year="2021" class="bg-white dark:bg-slate-900 rounded-xl border border-slate-200/80 dark:border-slate-800 p-6 shadow-sm">
+        <div class="flex flex-wrap items-center gap-2 mb-2">
+          <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-emerald-50 dark:bg-emerald-950/70 text-emerald-700 dark:text-emerald-300">Journal</span>
+          <span class="text-xs font-semibold text-slate-500 dark:text-slate-400 tabular-nums">Feb 2021 · Computers &amp; Security</span>
+        </div>
+        <h2 class="text-lg font-bold text-slate-900 dark:text-white leading-snug">
+          <a href="assets/publications/cloaking-cose.pdf" target="_blank" rel="noreferrer noopener" class="hover:text-blue-700 dark:hover:text-blue-400 transition">
+            On Cloaking Behaviors of Malicious Websites
+          </a>
+        </h2>
+        <p class="mt-1.5 text-sm text-slate-600 dark:text-slate-300">
+          <strong class="text-slate-900 dark:text-white">N. Samarasinghe</strong>, M. Mannan.
+        </p>
+        <p class="mt-1 text-sm text-slate-500 dark:text-slate-400 italic">Elsevier Computers &amp; Security, Volume 101, Feb. 2021.</p>
+        <div class="mt-4 flex flex-wrap items-center gap-2.5">
+          <a href="assets/publications/cloaking-cose.pdf" target="_blank" rel="noreferrer noopener" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-blue-50 dark:bg-blue-950/70 text-blue-700 dark:text-blue-300 hover:bg-blue-100 dark:hover:bg-blue-900/70 transition">PDF</a>
+          <button type="button" data-cite-key="samarasinghe2021cloaking" data-cite-title="On Cloaking Behaviors (COSE 2021)" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 transition">BibTeX</button>
+          <button type="button" data-toggle-details="details-cloak" aria-expanded="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
+            <span data-toggle-label>Key findings</span>
+            <svg class="w-3.5 h-3.5 transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg>
+          </button>
+        </div>
+        <div id="details-cloak" class="pub-details">
+          <p class="mt-4 pt-4 border-t border-slate-100 dark:border-slate-800 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+            Built a headless Chrome crawler comparing user-agent views across 100,000 typo- and combo-squatting domains. Identified 80% of cloaked sites as malicious, whereas VirusTotal flagged only 3.3% (127/3,880). Even after 3 months, 45.4% (1,024) remained active and only 3% (31) were flagged.
+          </p>
+        </div>
+      </article>
+
+      <!-- 7. Computers & Security 2019 (Global Web Tracking) -->
+      <article data-pub-card data-type="journal" data-topic="privacy" data-year="2019" class="bg-white dark:bg-slate-900 rounded-xl border border-slate-200/80 dark:border-slate-800 p-6 shadow-sm">
+        <div class="flex flex-wrap items-center gap-2 mb-2">
+          <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-emerald-50 dark:bg-emerald-950/70 text-emerald-700 dark:text-emerald-300">Journal</span>
+          <span class="text-xs font-semibold text-slate-500 dark:text-slate-400 tabular-nums">Jul 2019 · Computers &amp; Security</span>
+        </div>
+        <h2 class="text-lg font-bold text-slate-900 dark:text-white leading-snug">
+          <a href="assets/publications/tracking-globalIPs-cose.pdf" target="_blank" rel="noreferrer noopener" class="hover:text-blue-700 dark:hover:text-blue-400 transition">
+            Towards a Global Perspective on Web Tracking
+          </a>
+        </h2>
+        <p class="mt-1.5 text-sm text-slate-600 dark:text-slate-300">
+          <strong class="text-slate-900 dark:text-white">N. Samarasinghe</strong>, M. Mannan.
+        </p>
+        <p class="mt-1 text-sm text-slate-500 dark:text-slate-400 italic">Elsevier Computers &amp; Security, Volume 87, Jul. 2019.</p>
+        <div class="mt-4 flex flex-wrap items-center gap-2.5">
+          <a href="assets/publications/tracking-globalIPs-cose.pdf" target="_blank" rel="noreferrer noopener" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-blue-50 dark:bg-blue-950/70 text-blue-700 dark:text-blue-300 hover:bg-blue-100 dark:hover:bg-blue-900/70 transition">PDF</a>
+          <button type="button" data-cite-key="samarasinghe2019global" data-cite-title="Global Perspective on Web Tracking (COSE 2019)" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 transition">BibTeX</button>
+          <button type="button" data-toggle-details="details-global" aria-expanded="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
+            <span data-toggle-label>Key findings</span>
+            <svg class="w-3.5 h-3.5 transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg>
+          </button>
+        </div>
+        <div id="details-global" class="pub-details">
+          <p class="mt-4 pt-4 border-t border-slate-100 dark:border-slate-800 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+            Leveraged residential proxy nodes (Luminati) in 56 countries with OpenWPM to measure third-party tracking scripts and cookies on 2,050 distinct URLs (Alexa Top-1000, country-specific Top-50, and Twitter-shared links). Demonstrated how tracking varies significantly with geolocation, internet speed, censorship, and enforcement of privacy laws.
+          </p>
+        </div>
+      </article>
+
+      <!-- 8. Computers & Security 2019 (TLS) -->
+      <article data-pub-card data-type="journal" data-topic="tls security" data-year="2019" class="bg-white dark:bg-slate-900 rounded-xl border border-slate-200/80 dark:border-slate-800 p-6 shadow-sm">
+        <div class="flex flex-wrap items-center gap-2 mb-2">
+          <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-emerald-50 dark:bg-emerald-950/70 text-emerald-700 dark:text-emerald-300">Journal</span>
+          <span class="text-xs font-semibold text-slate-500 dark:text-slate-400 tabular-nums">Jan 2019 · Computers &amp; Security</span>
+        </div>
+        <h2 class="text-lg font-bold text-slate-900 dark:text-white leading-snug">
+          <a href="assets/publications/ssl-devices-cose.pdf" target="_blank" rel="noreferrer noopener" class="hover:text-blue-700 dark:hover:text-blue-400 transition">
+            Another Look at TLS Ecosystems in Networked Devices vs. Web Servers
+          </a>
+        </h2>
+        <p class="mt-1.5 text-sm text-slate-600 dark:text-slate-300">
+          <strong class="text-slate-900 dark:text-white">N. Samarasinghe</strong>, M. Mannan.
+        </p>
+        <p class="mt-1 text-sm text-slate-500 dark:text-slate-400 italic">Elsevier Computers &amp; Security, Volume 80, Jan. 2019.</p>
+        <div class="mt-4 flex flex-wrap items-center gap-2.5">
+          <a href="assets/publications/ssl-devices-cose.pdf" target="_blank" rel="noreferrer noopener" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-blue-50 dark:bg-blue-950/70 text-blue-700 dark:text-blue-300 hover:bg-blue-100 dark:hover:bg-blue-900/70 transition">PDF</a>
+          <button type="button" data-cite-key="samarasinghe2019tls" data-cite-title="TLS Ecosystems in Networked Devices (COSE 2019)" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 transition">BibTeX</button>
+          <button type="button" data-toggle-details="details-tls19" aria-expanded="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
+            <span data-toggle-label>Key findings</span>
+            <svg class="w-3.5 h-3.5 transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg>
+          </button>
+        </div>
+        <div id="details-tls19" class="pub-details">
+          <p class="mt-4 pt-4 border-t border-slate-100 dark:border-slate-800 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+            Longitudinal study of 6,319,951 TLS-supporting networked devices in Censys (May 2018 vs. Oct. 2016). While overall TLS adoption jumped from 29.4% to 73.7%, devices continued to deploy deprecated cryptographic primitives (RC4, SSLv3, MD5-RSA, known private keys, and 512/768-bit RSA keys) far behind Alexa Top-1M web servers.
+          </p>
+        </div>
+      </article>
+
+      <!-- 9. FC 2017 -->
+      <article data-pub-card data-type="conference" data-topic="tls security" data-year="2017" class="bg-white dark:bg-slate-900 rounded-xl border border-slate-200/80 dark:border-slate-800 p-6 shadow-sm">
+        <div class="flex flex-wrap items-center gap-2 mb-2">
+          <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-indigo-50 dark:bg-indigo-950/70 text-indigo-700 dark:text-indigo-300">Conference</span>
+          <span class="text-xs font-semibold text-slate-500 dark:text-slate-400 tabular-nums">2017 · Financial Cryptography (FC’17)</span>
+        </div>
+        <h2 class="text-lg font-bold text-slate-900 dark:text-white leading-snug">
+          <a href="assets/publications/ssl-devices-fc2017.pdf" target="_blank" rel="noreferrer noopener" class="hover:text-blue-700 dark:hover:text-blue-400 transition">
+            Short Paper: TLS Ecosystems in Networked Devices vs. Web Servers
+          </a>
+        </h2>
+        <p class="mt-1.5 text-sm text-slate-600 dark:text-slate-300">
+          <strong class="text-slate-900 dark:text-white">N. Samarasinghe</strong>, M. Mannan.
+        </p>
+        <p class="mt-1 text-sm text-slate-500 dark:text-slate-400 italic">Financial Cryptography and Data Security 2017 (FC’17).</p>
+        <div class="mt-4 flex flex-wrap items-center gap-2.5">
+          <a href="assets/publications/ssl-devices-fc2017.pdf" target="_blank" rel="noreferrer noopener" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-blue-50 dark:bg-blue-950/70 text-blue-700 dark:text-blue-300 hover:bg-blue-100 dark:hover:bg-blue-900/70 transition">PDF</a>
+          <button type="button" data-cite-key="samarasinghe2017tls" data-cite-title="TLS Ecosystems (FC'17)" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 transition">BibTeX</button>
+          <button type="button" data-toggle-details="details-fc17" aria-expanded="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
+            <span data-toggle-label>Key findings</span>
+            <svg class="w-3.5 h-3.5 transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg>
+          </button>
+        </div>
+        <div id="details-fc17" class="pub-details">
+          <p class="mt-4 pt-4 border-t border-slate-100 dark:border-slate-800 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+            Preliminary Censys study of 299,858 TLS-supporting networked devices (routers, modems, NAS, printers, SCADA, IoT) compared against Alexa Top-1M sites as of October 2016, uncovering widespread use of SSLv2/SSLv3, RC4, and factorable 512-bit RSA keys.
+          </p>
+        </div>
+      </article>
+
+      <!-- 10. IASSE 2005 -->
+      <article data-pub-card data-type="conference" data-topic="software" data-year="2005" class="bg-white dark:bg-slate-900 rounded-xl border border-slate-200/80 dark:border-slate-800 p-6 shadow-sm">
+        <div class="flex flex-wrap items-center gap-2 mb-2">
+          <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-indigo-50 dark:bg-indigo-950/70 text-indigo-700 dark:text-indigo-300">Conference</span>
+          <span class="text-xs font-semibold text-slate-500 dark:text-slate-400 tabular-nums">2005 · IASSE</span>
+        </div>
+        <h2 class="text-lg font-bold text-slate-900 dark:text-white leading-snug">
+          <a href="https://pdfs.semanticscholar.org/6aac/4a634049fc236859bab353fa2c399ed6bb8d.pdf" target="_blank" rel="noreferrer noopener" class="hover:text-blue-700 dark:hover:text-blue-400 transition">
+            Generating a Domain Model from a Use Case Model
+          </a>
+        </h2>
+        <p class="mt-1.5 text-sm text-slate-600 dark:text-slate-300">
+          <strong class="text-slate-900 dark:text-white">N. Samarasinghe</strong>, S. Somé.
+        </p>
+        <p class="mt-1 text-sm text-slate-500 dark:text-slate-400 italic">IASSE, 2005.</p>
+        <div class="mt-4 flex flex-wrap items-center gap-2.5">
+          <a href="https://pdfs.semanticscholar.org/6aac/4a634049fc236859bab353fa2c399ed6bb8d.pdf" target="_blank" rel="noreferrer noopener" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-blue-50 dark:bg-blue-950/70 text-blue-700 dark:text-blue-300 hover:bg-blue-100 dark:hover:bg-blue-900/70 transition">External PDF</a>
+          <button type="button" data-cite-key="samarasinghe2005domain" data-cite-title="Generating a Domain Model (IASSE 2005)" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 transition">BibTeX</button>
+        </div>
+      </article>
+    </div>
+
+    <!-- Empty State -->
+    <div id="pub-empty" class="hidden text-center py-12 bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 mt-4">
+      <p class="text-slate-600 dark:text-slate-400 font-medium">No publications match your search or filters.</p>
+      <button id="pub-reset" type="button" class="mt-3 px-4 py-2 rounded-lg text-sm font-medium bg-blue-700 text-white hover:bg-blue-800 transition">Reset filters</button>
+    </div>
+
+    <!-- Theses Section -->
+    <section class="mt-14">
+      <h2 class="font-serif-display text-2xl font-bold text-slate-900 dark:text-white mb-5">Theses</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <div class="bg-white dark:bg-slate-900 rounded-xl border border-slate-200/80 dark:border-slate-800 p-6 shadow-sm">
+          <span class="text-xs font-semibold uppercase tracking-wider text-blue-700 dark:text-blue-400">Ph.D. Thesis · 2022</span>
+          <h3 class="mt-1.5 font-bold text-slate-900 dark:text-white text-lg">“Measuring for privacy: From tracking to cloaking”</h3>
+          <p class="mt-1 text-sm text-slate-600 dark:text-slate-400">Concordia University, Montreal, Canada (237 pages)</p>
+          <div class="mt-4 flex flex-wrap gap-2.5">
+            <a href="assets/publications/Thesis-PhD-Samarasinghe-2022.pdf" target="_blank" rel="noreferrer noopener" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-blue-50 dark:bg-blue-950/70 text-blue-700 dark:text-blue-300 hover:bg-blue-100 transition">PDF</a>
+            <button type="button" data-cite-key="samarasinghe2022thesis" data-cite-title="Ph.D. Thesis (Concordia 2022)" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-200 transition">BibTeX</button>
+          </div>
+        </div>
+
+        <div class="bg-white dark:bg-slate-900 rounded-xl border border-slate-200/80 dark:border-slate-800 p-6 shadow-sm">
+          <span class="text-xs font-semibold uppercase tracking-wider text-blue-700 dark:text-blue-400">M.Sc. Thesis · 2005</span>
+          <h3 class="mt-1.5 font-bold text-slate-900 dark:text-white text-lg">“Supporting instances in use cases”</h3>
+          <p class="mt-1 text-sm text-slate-600 dark:text-slate-400">University of Ottawa, Ottawa, Canada (MCS 2005)</p>
+          <div class="mt-4 flex flex-wrap gap-2.5">
+            <a href="https://ruor.uottawa.ca/bitstreams/9f515632-c51c-43c8-864f-aa097b35ea0d/download" target="_blank" rel="noreferrer noopener" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-blue-50 dark:bg-blue-950/70 text-blue-700 dark:text-blue-300 hover:bg-blue-100 transition">External PDF</a>
+            <button type="button" data-cite-key="samarasinghe2005thesis" data-cite-title="M.Sc. Thesis (uOttawa 2005)" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-200 transition">BibTeX</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Press Releases Section -->
+    <section class="mt-14">
+      <h2 class="font-serif-display text-2xl font-bold text-slate-900 dark:text-white mb-5">Press Releases &amp; Media Coverage</h2>
+      <div class="space-y-3">
+        <a href="https://apnews.com/press-release/globe-newswire/cryptocurrency-technology-health-covid-cybercrime-f4e0bedfaa7b3061ba56e8b296f5b1ea" target="_blank" rel="noreferrer noopener" class="elevate-card block bg-white dark:bg-slate-900 rounded-xl border border-slate-200/80 dark:border-slate-800 hover:border-blue-500/60 p-5 shadow-sm">
+          <div class="text-xs font-semibold text-blue-700 dark:text-blue-400">Associated Press · Nov 18, 2022</div>
+          <div class="mt-1 font-semibold text-slate-900 dark:text-white">APWG Announces Papers Accepted for the 2022 Annual Symposium on Electronic Crime Research — Messages From the Edge of the Cybercrime Experience</div>
+        </a>
+
+        <div class="elevate-card bg-white dark:bg-slate-900 rounded-xl border border-slate-200/80 dark:border-slate-800 p-5 shadow-sm">
+          <div class="text-xs font-semibold text-blue-700 dark:text-blue-400">Le Devoir · Nov 7, 2022</div>
+          <a href="https://www.ledevoir.com/societe/769747/securite-informatique-des-donnees-recoltees-sur-les-sites-gouvernementaux" target="_blank" rel="noreferrer noopener" class="mt-1 block font-semibold text-slate-900 dark:text-white hover:text-blue-700 dark:hover:text-blue-400 transition">
+            Des données récoltées sur les sites gouvernementaux
+          </a>
+          <a href="https://www-ledevoir-com.translate.goog/societe/769747/securite-informatique-des-donnees-recoltees-sur-les-sites-gouvernementaux?_x_tr_sl=fr&_x_tr_tl=en&_x_tr_hl=en-US&_x_tr_pto=wapp" target="_blank" rel="noreferrer noopener" class="mt-1.5 inline-block text-xs font-medium text-slate-500 dark:text-slate-400 hover:text-blue-700 dark:hover:text-blue-400 underline">
+            Read English translation
+          </a>
+        </div>
+
+        <a href="https://www.concordia.ca/news/stories/2022/05/17/government-websites-and-apps-use-the-same-tracking-software-as-commercial-ones-according-to-new-concordia-research.html?c=/news/topic" target="_blank" rel="noreferrer noopener" class="elevate-card block bg-white dark:bg-slate-900 rounded-xl border border-slate-200/80 dark:border-slate-800 hover:border-blue-500/60 p-5 shadow-sm">
+          <div class="text-xs font-semibold text-blue-700 dark:text-blue-400">Concordia News · May 17, 2022</div>
+          <div class="mt-1 font-semibold text-slate-900 dark:text-white">Government websites and apps use the same tracking software as commercial ones, according to new Concordia research</div>
+        </a>
+      </div>
+    </section>
+
+    <div class="mt-12">
+      <a href="index.html" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-blue-700 hover:bg-blue-800 text-white font-medium text-sm transition">
+        &larr; Back to Home
+      </a>
+    </div>
+  </main>
+
+  <!-- BibTeX Modal -->
+  <div id="bibtex-modal" class="fixed inset-0 z-[100] hidden flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="bibtex-title">
+    <div id="bibtex-backdrop" class="fixed inset-0 bg-slate-950/60 backdrop-blur-sm"></div>
+    <div class="relative z-10 w-full max-w-2xl bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-700 shadow-2xl overflow-hidden">
+      <div class="px-6 py-4 border-b border-slate-200 dark:border-slate-800 flex items-center justify-between">
+        <h3 id="bibtex-title" class="font-semibold text-slate-900 dark:text-white">BibTeX Citation</h3>
+        <button id="bibtex-close" type="button" class="p-1.5 rounded-lg text-slate-500 hover:bg-slate-100 dark:hover:bg-slate-800" aria-label="Close modal">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" /></svg>
+        </button>
+      </div>
+      <div class="p-6">
+        <pre class="bg-slate-950 text-slate-100 rounded-xl p-4 text-xs sm:text-sm overflow-x-auto leading-relaxed"><code id="bibtex-code"></code></pre>
+        <div class="mt-4 flex justify-end gap-2">
+          <button id="bibtex-copy" type="button" class="px-4 py-2 rounded-lg bg-blue-700 hover:bg-blue-800 text-white text-sm font-medium transition">Copy BibTeX</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-slate-500 dark:text-slate-400">
+      <p>&copy; <span data-current-year>2026</span> Nayanamana Samarasinghe, Ph.D.</p>
+      <div class="flex flex-wrap items-center gap-5">
+        <a href="index.html" class="hover:text-blue-700 dark:hover:text-blue-400 transition">Home</a>
+        <a href="academics.html" class="hover:text-blue-700 dark:hover:text-blue-400 transition">Academics</a>
+<!--
+        <a href="resume.html" class="hover:text-blue-700 dark:hover:text-blue-400 transition">Resume</a>
+-->
+        <a href="convocation.html" class="hover:text-blue-700 dark:hover:text-blue-400 transition">Convocation</a>
+      </div>
+    </div>
+  </footer>
+
+  <button id="scroll-top-btn" type="button" aria-label="Scroll to top" class="fixed bottom-6 right-6 z-40 p-3 rounded-full bg-blue-700 hover:bg-blue-800 text-white shadow-lg opacity-0 pointer-events-none translate-y-4 transition-all duration-200">
+    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 15l7-7 7 7" /></svg>
+  </button>
+</body>
+</html>
